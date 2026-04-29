@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.1](https://github.com/nervosnetwork/ckb/compare/ckb-sync-v1.3.0...ckb-sync-v1.3.1) - 2026-04-29
+
+### Added
+
+- add inserted valid header INFO level log (#5183) (by @eval-exec)
+
+### Changed
+
+- use is_multiple_of to replace % operator (#5189) (by @eval-exec)
+
+### Contributors
+
+- @eval-exec
+
 ## [1.3.0](https://github.com/nervosnetwork/ckb/compare/ckb-sync-v1.2.0...ckb-sync-v1.3.0) - 2026-03-02
 
 ### Added
